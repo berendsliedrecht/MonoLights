@@ -7,12 +7,13 @@ import androidx.compose.runtime.Composable
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.monoapps.monolights.ui.HomeScreen
 import com.monoapps.monolights.ui.SetupScreen
+import com.monoapps.monolights.ui.systemTypography
 import com.mudita.mmd.ThemeMMD
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContent { ThemeMMD { App() } }
+        setContent { ThemeMMD(typography = systemTypography) { App() } }
     }
 }
 
